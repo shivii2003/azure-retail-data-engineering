@@ -1,0 +1,55 @@
+{
+	"name": "ds_retail_excel_source",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_adls_gap_dev",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Excel",
+		"typeProperties": {
+			"sheetName": "Online Retail",
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "Online Retail.xlsx",
+				"fileSystem": "bronze"
+			},
+			"firstRowAsHeader": true
+		},
+		"schema": [
+			{
+				"name": "InvoiceNo",
+				"type": "String"
+			},
+			{
+				"name": "StockCode",
+				"type": "String"
+			},
+			{
+				"name": "Description",
+				"type": "String"
+			},
+			{
+				"name": "Quantity",
+				"type": "String"
+			},
+			{
+				"name": "InvoiceDate",
+				"type": "String"
+			},
+			{
+				"name": "UnitPrice",
+				"type": "String"
+			},
+			{
+				"name": "CustomerID",
+				"type": "String"
+			},
+			{
+				"name": "Country",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

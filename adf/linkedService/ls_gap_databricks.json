@@ -1,0 +1,14 @@
+{
+	"name": "ls_gap_databricks",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405610405819382.2.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/6d9e447b-209d-46e1-ae45-01e9a554adab/resourceGroups/rg-gap-retail-dev/providers/Microsoft.Databricks/workspaces/dbw-gap-retail-dev-001",
+			"existingClusterId": "1201-191750-wu2hldy3"
+		}
+	}
+}

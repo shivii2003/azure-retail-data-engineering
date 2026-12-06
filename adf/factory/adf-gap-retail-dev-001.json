@@ -1,0 +1,16 @@
+{
+	"name": "adf-gap-retail-dev-001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ac204fee-cd2f-4005-acc0-9dfd55f26b7a",
+		"tenantId": "51413eb3-664e-411c-8e89-3b1d617ba230"
+	}
+}

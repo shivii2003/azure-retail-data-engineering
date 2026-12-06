@@ -1,0 +1,25 @@
+{
+	"name": "ds_retail_csv_sink",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_adls_gap_dev",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "retail_transactions.csv",
+				"folderPath": "staging",
+				"fileSystem": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
