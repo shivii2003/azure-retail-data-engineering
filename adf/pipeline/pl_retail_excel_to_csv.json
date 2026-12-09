@@ -78,7 +78,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/shivam2002mathur@gmail.com/03_Retail_ADF_Automation",
+					"notebookPath": "/Shared/gap-retail-dev/03_Retail_ADF_Automation",
 					"baseParameters": {
 						"environment": "dev",
 						"source_file": "retail_transactions.csv",
@@ -93,7 +93,14 @@
 			{
 				"name": "Data_Quality_Validation",
 				"type": "DatabricksNotebook",
-				"dependsOn": [],
+				"dependsOn": [
+					{
+						"activity": "Bronze_to_Gold",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
 				"policy": {
 					"timeout": "0.00:30:00",
 					"retry": 0,
@@ -103,7 +110,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/shivam2002mathur@gmail.com/08_Automated_Data_Quality"
+					"notebookPath": "/Shared/gap-retail-dev/08_Automated_Data_Quality"
 				},
 				"linkedServiceName": {
 					"referenceName": "ls_gap_databricks",
