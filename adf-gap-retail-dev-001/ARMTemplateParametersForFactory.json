@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-gap-retail-dev-001"
+		},
+		"ls_adls_gap_dev_properties_typeProperties_url": {
+			"value": "https://stgapretaildev001.dfs.core.windows.net/"
+		},
+		"ls_gap_databricks_properties_typeProperties_existingClusterId": {
+			"value": "1201-191750-wu2hldy3"
+		}
+	}
+}
