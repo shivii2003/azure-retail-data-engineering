@@ -1,4 +1,4 @@
-# John Retail – Azure Data Engineering Project
+# GAP Retail – Azure Data Engineering Project
 
 ## Project overview
 
@@ -21,4 +21,4 @@ An independent, enterprise-style retail data engineering simulation for learning
 
 ## Disclaimer
 
-John Retail is a fictional project name. This independent educational project is not affiliated with GAP Inc. or any real retail organization. Legacy GAP identifiers in technical configurations are retained for compatibility and do not indicate a client relationship. Use only public or synthetic data; do not include confidential client data or credentials.
+This is an independent educational and portfolio project designed to simulate an enterprise retail data engineering workflow. It is not a real GAP Inc. client engagement and is not affiliated with, sponsored by, or endorsed by GAP Inc. The name is used solely for illustrative purposes. Use only public or synthetic data; do not include confidential client data or credentials.
