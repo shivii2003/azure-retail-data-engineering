@@ -2,7 +2,7 @@
 	"name": "ls_adls_gap_dev",
 	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
-		"description": "Connection to John Retail Data Lake",
+		"description": "Connection to GAP Retail Data Lake",
 		"annotations": [],
 		"type": "AzureBlobFS",
 		"typeProperties": {
